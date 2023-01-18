@@ -1,2 +1,2 @@
-# [Bar Steward Wiki](wiki/Bar-Steward)
+# [Bar Steward Wiki](wiki/Home)
 * [Widgets](Widgets)
