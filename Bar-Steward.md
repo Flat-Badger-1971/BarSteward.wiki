@@ -25,7 +25,7 @@ There are also keybinds to toggle hiding/showing of specific bars and a widget c
 
 ## Widgets
 * [Current Time](Current-Time)
-* Alliance Points
+* [Alliance Points](Alliance-Points)
 * Crown Gems
 * Crowns
 * Event Tickets
