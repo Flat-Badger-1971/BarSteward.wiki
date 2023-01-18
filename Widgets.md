@@ -1,80 +1,80 @@
 ## Widgets
-* [Current Time](Current-Time)
+* [Achievement Points](Achievement-Points)
+* [Active Bar](Active-Bar)
 * [Alliance Points](Alliance-Points)
-* Crown Gems
-* Crowns
-* Event Tickets
-* Gold
-* Seal of Endeavour
-* Telvar Stones
-* Transmute Crystals
-* Undaunted Keys
-* Writ Vouchers
-* Inventory Space
-* Bank Space
-* FPS
-* Latency
-* Blacksmithing
-* Woodworking
-* Clothing
-* Jewel Crafting
-* Repair Cost
-* Mount Training
-* Companion Rapport
-* Champion Points
-* Mundus Stone
-* Durability
-* Daily Endeavours
-* Weekly Endeavours
-* Repair Kits
-* Stolen Items
-* Recall Cooldown
-* Fence Transactions
-* Current Zone
-* Player Name
-* Player Race
-* Player Class
-* Player Allicance
-* Leads
-* Soul Gems
-* Online Friends
-* Memory Usage
-* Skyshards
-* Skill Points
-* Writs, Surveys and Treasure Maps
-* Fence Reset Timer
-* Weekly Endeavours Progress
-* Trophy Vault Keys
-* Lockpicks
-* Launder Transactions
-* Speed
-* Crafting Dailies
-* Online Guild Friends
-* Daily Endeavour Timer
-* Weekly Endeavour Timer
-* Companion Level
-* Tribute Club Rank
-* Player Level
-* Achievement Points
-* Daily Pledge Timer
-* Shadowy Supplier Timer
-* LFG Timer
-* Crafting Daily Timer
-* Item Watcher
-* Tamriel Time
-* Active Bar
-* DPS
-* Lorebooks
-* Recipes
-* Random Memento
-* Random Pet
-* Random Mount
-* Random Emote
-* Containers
-* Treasure
-* Random Dungeon rewards
-* Player Location (subzone)
-* Random Battleground rewards
-* Random Tales of Tribute rewards
-* Player Experience
-* Missing Motifs for held writs
+* [Bank Space](Bank-Space)
+* [Blacksmithing](Blacksmithing)
+* [Champion Points](Champion-Points)
+* [Clothing](Clothing)
+* [Companion Level](Companion-Level)
+* [Companion Rapport](Companion-Rapport)
+* [Containers](Containers)
+* [Crafting Dailies](Crafting-Dailies)
+* [Crafting Daily Timer](Crafting-Daily-Timer)
+* [Crown Gems](Crown-Gems)
+* [Crowns](Crowns)
+* [Current Time](Current-Time)
+* [Current Zone](Current-Zone)
+* [Daily Endeavours](Daily-Endeavours)
+* [Daily Endeavour Timer](Daily-Endeavour-Timer)
+* [Daily Pledge Timer](Daily-Pledge-Timer)
+* [DPS](DPS)
+* [Durability](Durability)
+* [Event Tickets](Event-Tickets)
+* [Fence Reset Timer](Fence-Reset-Timer)
+* [Fence Transactions](Fence-Transactions)
+* [FPS](FPS)
+* [Gold](Gold)
+* [Inventory Space](Inventory-Space)
+* [Item Watcher](Item-Watcher)
+* [Jewel Crafting](Jewel-Crafting)
+* [Latency](Latency)
+* [Launder Transactions](Launder-Transactions)
+* [Leads](Leads)
+* [LFG Timer](LFG-Timer)
+* [Lockpicks](Lockpicks)
+* [Lorebooks](Lorebooks)
+* [Memory Usage](Memory-Usage)
+* [Missing Motifs for held writs](Missing-Motifs)
+* [Mount Training](Mount-Training)
+* [Mundus Stone](Mundus-Stone)
+* [Online Friends](Online-Friends)
+* [Online Guild Friends](Online-Guild-Friends)
+* [Player Alliance](Player-Alliance)
+* [Player Class](Player-Class)
+* [Player Experience](Player-Experience)
+* [Player Level](Player-Level)
+* [Player Location (subzone)](Player-Location)
+* [Player Name](Player-Name)
+* [Player Race](Player-Race)
+* [Random Battleground rewards](Random-Battleground-rewards)
+* [Random Dungeon rewards](Random-Dungeon-rewards)
+* [Random Emote](Random-Emote)
+* [Random Memento](Random-Memento)
+* [Random Mount](Random-Mount)
+* [Random Pet](Random-Pet)
+* [Random Tales of Tribute rewards](Random-Tales-of-Tribute-rewards)
+* [Recall Cooldown](Recall-Cooldown)
+* [Recipes](Recipes)
+* [Repair Cost](Repair-Cost)
+* [Repair Kits](Repair-Kits)
+* [Seal of Endeavour](Seal-of-Endeavour)
+* [Shadowy Supplier Timer](Shadowy-Supplier-Timer)
+* [Skill Points](Skill-Points)
+* [Skyshards](Skyshards)
+* [Soul Gems](Soul-Gems)
+* [Speed](Speed)
+* [Stolen Items](Stolen-Items)
+* [Tamriel Time](Tamriel-Time)
+* [Telvar Stones](Telvar-Stones)
+* [Transmute Crystals](Transmute-Crystals)
+* [Treasure](Treasure)
+* [Tribute Club Rank](Tribute-Club-Rank)
+* [Trophy Vault Keys](Trophy-Vault-Keys)
+* [Undaunted Keys](Undaunted-Keys)
+* [Weekly Endeavours](Weekly-Endeavours)
+* [Weekly Endeavours Progress](Weekly-Endeavours-Progress)
+* [Weekly Endeavour Timer](Weekly-Endeavour-Timer)
+* [Woodworking](Woodworking)
+* [Writ Vouchers](Writ-Vouchers)
+* [Writs, Surveys and Treasure Maps](Writs-Surveys)
