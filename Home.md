@@ -24,7 +24,7 @@ There are also keybinds to toggle hiding/showing of specific bars and a widget c
 [Port to Friend's House - optional for the porting widget creator](https://www.esoui.com/downloads/info1758-PorttoFriendsHouse.html)
 
 ## Widgets
-* [Current Time](wiki/Current-Time)
+* [Current Time](Current-Time)
 * Alliance Points
 * Crown Gems
 * Crowns
