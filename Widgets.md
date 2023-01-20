@@ -1,4 +1,6 @@
 ## Widgets
+All widgets have widget specific settings available. Some widgets can change colour depending on their value, some can generate an in-game warning or alert message on screen, some can generate an alert sound. It's worth checking the settings for a widget when you add it to a bar to ensure it's configured to your liking.
+
 * [Achievement Points](Achievement-Points)
 * [Active Bar](Active-Bar)
 * [Alliance Points](Alliance-Points)
