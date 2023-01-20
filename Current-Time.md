@@ -3,7 +3,7 @@
 ## Current Time
 Displays the current local time
 
-* Updates every 1000ms
+* Updates once per second
 
 * Tooltip shows widget name
 
