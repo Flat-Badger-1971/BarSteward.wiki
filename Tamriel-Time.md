@@ -6,3 +6,12 @@
 ![6_64](https://user-images.githubusercontent.com/1272960/213766011-275fc259-5829-40aa-9ef8-bf34788e1a25.png)
 ![7_64](https://user-images.githubusercontent.com/1272960/213766028-01cfee08-8742-4a00-bce7-070524bee0e4.png)
 ![8_64](https://user-images.githubusercontent.com/1272960/213766042-34b404e8-1eb7-41cf-b140-72d28e1ef689.png)
+
+## Tamriel Time
+Displays the simulated game time and current in-game moon phase. There are approximately 4 seconds in-game time to each second in real time. Requires [LibClockTST](https://www.esoui.com/downloads/info2533-LibClockTST.html)
+
+* Updates once per second
+
+* Tooltip shows widget name
+
+* No click handler
