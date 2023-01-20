@@ -1,0 +1,3 @@
+Housing widgets can be created by the player to port to any house the player owns, either inside or outside the house.
+
+If the player also has [Port to Friend's House](https://www.esoui.com/downloads/info1758-PorttoFriendsHouse.html), any house mark as a favourite in Port to Friend's House can also be used to create a widget, although in this instance you cannot control whether you land inside or outside the house.
