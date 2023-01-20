@@ -5,6 +5,6 @@ Displays the number of Writs, Surveys and Treasure Maps held by the current char
 
 * Updates each time the character's bag slots are updated
 
-* Tooltip shows widget name and a summary of writs, surveys and treasure maps held
+* Tooltip shows widget name and a summary of writs, surveys and treasure maps held. If the player also has [WritWorthy](https://www.esoui.com/downloads/info1605-WritWorthy.html) installed, the tooltip will show how many writs can currently be worked on.
 
 * No click handler
