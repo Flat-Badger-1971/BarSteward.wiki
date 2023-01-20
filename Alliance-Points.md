@@ -3,7 +3,7 @@
 ## Alliance Points
 Displays the number of Alliance Points held by the current character and/or in the bank
 
-* Updates each time the player zones in and any time the player's alliance points are update in-game
+* Updates each time the player zones in and any time the player's alliance points are updated
 
 * Tooltip shows widget name and quantity of alliance points held in the current player's inventory and bank, as well as the combined amount and points held by other characters
 
