@@ -6,7 +6,7 @@
 ![class_templar](https://user-images.githubusercontent.com/1272960/213761541-4be536fd-e772-4370-8acf-6d1f6172490b.png)
 ![class_warden](https://user-images.githubusercontent.com/1272960/213761548-60bd6a6f-8706-4386-baa8-3287d4511725.png)
 
-## Player Class
+## Class
 Displays the current character's class. The icon will change to match this class.
 
 * Updates each time the player zones in
