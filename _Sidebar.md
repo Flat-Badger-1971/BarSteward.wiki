@@ -64,7 +64,7 @@
   * [Recipes](Recipes)
   * [Repair Cost](Repair-Cost)
   * [Repair Kits](Repair-Kits)
-  * [Seal of Endeavour](Seal-of-Endeavour)
+  * [Seals of Endeavour](Seals-of-Endeavour)
   * [Shadowy Supplier Timer](Shadowy-Supplier-Timer)
   * [Skill Points](Skill-Points)
   * [Skyshards](Skyshards)
