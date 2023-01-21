@@ -27,7 +27,7 @@
   * [Daily Crafting Writs Time Remaining](Daily-Crafting-Writs-Time-Remaining)
   * [Daily Endeavour Progress](Daily-Endeavour-Progress)
   * [Daily Endeavour Time Remaining](Daily-Endeavour-Time-Remaining)
-  * [Daily Pledge Timer](Daily-Pledge-Timer)
+  * [Daily Undaunted Pledges Time Remaining](Daily-Undaunted-Pledges-Time-Remaining)
   * [DPS](DPS)
   * [Event Tickets](Event-Tickets)
   * [Fence Reset Timer](Fence-Reset-Timer)
