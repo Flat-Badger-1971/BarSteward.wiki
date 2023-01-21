@@ -1,5 +1,6 @@
 # [Bar Steward Wiki](Home)
 * [Housing Widgets](Housing-Widgets)
+  * [Keybinds](Housing-Keybinds)
 * [Widgets](Widgets)
   * [Achievement Points](Achievement-Points)
   * [Active Bar](Active-Bar)
