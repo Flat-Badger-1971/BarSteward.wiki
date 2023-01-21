@@ -78,7 +78,7 @@ All widgets have widget specific settings available. Some widgets can change col
 * [Use Random Emote](Use-Random-Emote)
 * [Use Random Memento](Use-Random-Memento)
 * [Weekly Endeavours](Weekly-Endeavours)
-* [Weekly Endeavours Progress](Weekly-Endeavours-Progress)
+* [Weekly Endeavours Best Progress](Weekly-Endeavours-Best-Progress)
 * [Weekly Endeavour Timer](Weekly-Endeavour-Timer)
 * [Woodworking](Woodworking)
 * [Writ Vouchers](Writ-Vouchers)
