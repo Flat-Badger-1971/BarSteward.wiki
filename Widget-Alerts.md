@@ -13,3 +13,6 @@ The following widgets are able to generate a warning sound and/or a centre scree
 * [Lowest Item Durability](Lowest-Item-Durability)
 * [Repair Kits](Repair-Kits)
 * [Seals of Endeavour](Seals-of-Endeavour)
+* [Tel Var Stones](Telvar-Stones)
+* [Time](Time)
+* [Undaunted Keys](Undaunted-Keys)
