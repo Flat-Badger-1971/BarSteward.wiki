@@ -80,6 +80,6 @@ All widgets have widget specific settings available. Some widgets can change col
 * [Weekly Endeavours](Weekly-Endeavours)
 * [Weekly Endeavours Best Progress](Weekly-Endeavours-Best-Progress)
 * [Weekly Endeavours Progress](Weekly-Endeavours-Progress)
-* [Weekly Endeavour Timer](Weekly-Endeavour-Timer)
+* [Weekly Endeavour Time Remaining](Weekly-Endeavour-Time-Remaining)
 * [Woodworking](Woodworking)
 * [Writ Vouchers](Writ-Vouchers)
