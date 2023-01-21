@@ -10,4 +10,6 @@ The following widgets are able to generate a warning sound and/or a centre scree
 * [Inventory Space](Inventory-Space)
 * [Item Watcher](Item-Watcher)
 * [Launder Transactions](Launder-Transactions)
-* [Lowest Item Durability](Durability)
+* [Lowest Item Durability](Lowest-Item-Durability)
+* [Repair Kits](Repair-Kits)
+* [Seals of Endeavour](Seals-of-Endeavour)
