@@ -32,6 +32,7 @@ All widgets have widget specific settings available. Some widgets can change col
 * [Fence Transactions](Fence-Transactions)
 * [FPS](FPS)
 * [Friends Online](Friends-Online)
+* [Furnishings](Furnishings)
 * [Gold](Gold)
 * [Guild Friends Online](Guild-Friends-Online)  
 * [Inventory Space](Inventory-Space)
