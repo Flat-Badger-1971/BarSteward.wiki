@@ -69,7 +69,7 @@
   * [Stolen Items](Stolen-Items)
   * [Summon Random Pet](Summon-Random-Pet)
   * [Tamriel Time](Tamriel-Time)
-  * [Telvar Stones](Telvar-Stones)
+  * [Tel Var Stones](Tel-Var-Stones)
   * [Time](Time)
   * [Time to Dungeon Reward Reset](Time-to-Dungeon-Reward-Reset)
   * [Transmute Crystals](Transmute-Crystals)
