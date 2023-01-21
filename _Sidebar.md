@@ -55,7 +55,7 @@
   * [Player Level](Player-Level)
   * [Player Location (subzone)](Player-Location)
   * [Player Name](Player-Name)
-  * [Player Race](Player-Race)
+  * [Race](Race)
   * [Random Battleground rewards](Random-Battleground-rewards)
   * [Random Dungeon rewards](Random-Dungeon-rewards)
   * [Random Emote](Random-Emote)
