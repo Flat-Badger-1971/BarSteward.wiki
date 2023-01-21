@@ -39,7 +39,7 @@
   * [LFG Timer](LFG-Timer)
   * [Lockpicks](Lockpicks)
   * [Lorebooks](Lorebooks)
-  * [Lowest Item Durability](Durability)
+  * [Lowest Item Durability](Lowest-Item-Durability)
   * [Memory Usage](Memory-Usage)
   * [Missing Motifs for held writs](Missing-Motifs)
   * [Mount Training](Mount-Training)
