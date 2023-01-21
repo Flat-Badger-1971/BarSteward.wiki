@@ -24,7 +24,7 @@ All widgets have widget specific settings available. Some widgets can change col
 * [Daily Crafting Writs](Daily-Crafting-Writs)
 * [Daily Crafting Writs Time Remaining](Daily-Crafting-Writs-Time-Remaining)
 * [Daily Endeavour Progress](Daily-Endeavour-Progress)
-* [Daily Endeavour Timer](Daily-Endeavour-Timer)
+* [Daily Endeavour Time Remaining](Daily-Endeavour-Time-Remaining)
 * [Daily Pledge Timer](Daily-Pledge-Timer)
 * [DPS](DPS)
 * [Event Tickets](Event-Tickets)
