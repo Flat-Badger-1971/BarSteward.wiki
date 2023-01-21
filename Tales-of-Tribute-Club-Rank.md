@@ -7,7 +7,7 @@
 ![tributeclubrank_6](https://user-images.githubusercontent.com/1272960/213233259-9d718118-e555-4ef6-882c-46f030d5ae31.png)
 ![tributeclubrank_7](https://user-images.githubusercontent.com/1272960/213232662-31d26420-37fa-490b-95a8-504484b19bdb.png)
 
-## Tribute Clube Rank
+## Tales of Tribute Clube Rank
 Displays your current competitive Tales of Tribute club rank with the appropriate icon.
 
 * Updates each time the player zones in, when the club rank changes, club experience is gained or the club interface is initialised
