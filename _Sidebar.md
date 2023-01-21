@@ -45,6 +45,7 @@
   * [Lockpicks](Lockpicks)
   * [Lorebooks](Lorebooks)
   * [Lowest Item Durability](Lowest-Item-Durability)
+  * [Master Writs, Surveys and Treasure Maps](Master-Writs-Surveys-Treasure-Maps)
   * [Memory Usage](Memory-Usage)
   * [Missing Motifs for held writs](Missing-Motifs)
   * [Mount Training](Mount-Training)
@@ -83,4 +84,3 @@
   * [Weekly Endeavour Timer](Weekly-Endeavour-Timer)
   * [Woodworking](Woodworking)
   * [Writ Vouchers](Writ-Vouchers)
-  * [Writs, Surveys and Treasure Maps](Writs-Surveys)
