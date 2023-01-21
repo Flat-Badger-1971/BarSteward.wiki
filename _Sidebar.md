@@ -81,6 +81,7 @@
   * [Use Random Memento](Use-Random-Memento)
   * [Weekly Endeavours](Weekly-Endeavours)
   * [Weekly Endeavours Best Progress](Weekly-Endeavours-Best-Progress)
+  * [Weekly Endeavours Progress](Weekly-Endeavours-Progress)
   * [Weekly Endeavour Timer](Weekly-Endeavour-Timer)
   * [Woodworking](Woodworking)
   * [Writ Vouchers](Writ-Vouchers)
