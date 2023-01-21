@@ -52,6 +52,7 @@
   * [Missing Motifs for held writs](Missing-Motifs)
   * [Movement Speed](Movement-Speed)
   * [Mundus Stone](Mundus-Stone)
+  * [Museum Pieces](Museum-Pieces)
   * [Player Experience](Player-Experience)
   * [Player Level](Player-Level)
   * [Player Location (subzone)](Player-Location)
