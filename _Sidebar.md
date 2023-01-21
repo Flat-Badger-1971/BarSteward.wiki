@@ -19,6 +19,7 @@
   * [Champion Points](Champion-Points)
   * [Class](Class)
   * [Clothing](Clothing)
+  * [Companion Items](Companion-Items)
   * [Containers](Containers)
   * [Crown Gems](Crown-Gems)
   * [Crowns](Crowns)
