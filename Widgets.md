@@ -4,6 +4,7 @@ Bar Steward uses an Object Oriented approach to widget creation, that is, all wi
 All widgets have widget specific settings available. Some widgets can change colour depending on their value, some can generate an in-game warning or alert message on screen, some can generate an alert sound. It's worth checking the settings for a widget when you add it to a bar to ensure it's configured to your liking.
 
 * [Achievement Points Earned](Achievement-Points-Earned)
+* [Acquired Skyshards](Acquired-Skyshards)
 * [Active Bar](Active-Bar)
 * [Alliance Points](Alliance-Points)
 * [Bank Space](Bank-Space)
@@ -65,7 +66,6 @@ All widgets have widget specific settings available. Some widgets can change col
 * [Seals of Endeavour](Seals-of-Endeavour)
 * [Shadowy Supplier Timer](Shadowy-Supplier-Timer)
 * [Skill Points](Skill-Points)
-* [Skyshards](Skyshards)
 * [Soul Gems](Soul-Gems)
 * [Speed](Speed)
 * [Stolen Items](Stolen-Items)
