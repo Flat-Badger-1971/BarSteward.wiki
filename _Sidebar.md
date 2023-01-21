@@ -25,7 +25,7 @@
   * [Current Zone](Current-Zone)
   * [Daily Crafting Writs](Daily-Crafting-Writs)
   * [Daily Crafting Writs Time Remaining](Daily-Crafting-Writs-Time-Remaining)
-  * [Daily Endeavours](Daily-Endeavours)
+  * [Daily Endeavour Progress](Daily-Endeavour-Progress)
   * [Daily Endeavour Timer](Daily-Endeavour-Timer)
   * [Daily Pledge Timer](Daily-Pledge-Timer)
   * [DPS](DPS)
