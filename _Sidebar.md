@@ -5,7 +5,7 @@
   * [Keybinds](Housing-Keybinds)
 * [Widgets with Alerts](Widget-Alerts)
 * [Widgets](Widgets)
-  * [Achievement Points](Achievement-Points)
+  * [Achievement Points Earned](Achievement-Points-Earned)
   * [Active Bar](Active-Bar)
   * [Alliance Points](Alliance-Points)
   * [Bank Space](Bank-Space)
