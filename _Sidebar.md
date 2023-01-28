@@ -30,6 +30,7 @@
   * [Daily Endeavour Time Remaining](Daily-Endeavour-Time-Remaining)
   * [Daily Undaunted Pledges Time Remaining](Daily-Undaunted-Pledges-Time-Remaining)
   * [DPS](DPS)
+  * [Equipped Poisons](Equipped-Poisons)
   * [Event Tickets](Event-Tickets)
   * [Fence Reset Timer](Fence-Reset-Timer)
   * [Fence Transactions](Fence-Transactions)
