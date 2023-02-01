@@ -1,5 +1,5 @@
 # Bar Steward Wiki
-Inspired by Wykkyd toolbar, Bar Steward provides 83+ widgets (and counting) that can be placed across multiple bars, aligned either horizontally or vertically. Some of the widgets provide additional information when hovered over. Others can open UI elements when clicked. Some widgets can also provide an audible alert and an on-screen message.
+Inspired by Wykkyd toolbar, Bar Steward provides 87+ widgets (and counting) that can be placed across multiple bars, aligned either horizontally or vertically. Some of the widgets provide additional information when hovered over. Others can open UI elements when clicked. Some widgets can also provide an audible alert and an on-screen message.
 
 There are also keybinds to toggle hiding/showing of specific bars and a widget creator to create widget for porting to your houses (compatible with Port To Friend's House), also with keybinds.
 
