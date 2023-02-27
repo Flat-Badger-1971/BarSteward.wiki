@@ -1,6 +1,8 @@
 # [Bar Steward Wiki](Home)
 * [Bars](Bars)
   * [Keybinds](Bar-Keybinds)
+  * [Export](Bar-Export)
+  * [Import](Bar-Import)
 * [Housing Widgets](Housing-Widgets)
   * [Keybinds](Housing-Keybinds)
 * [Widgets with Alerts](Widget-Alerts)
