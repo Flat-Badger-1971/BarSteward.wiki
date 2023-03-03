@@ -5,6 +5,7 @@ The following widgets are able to generate a warning sound and/or a centre scree
 * [Champion Points](Champion-Points)
 * [Event Tickets](Event-Tickets)
 * [Fence Transactions](Fence-Transactions)
+* [Found Recipes](Found-Recipes)
 * [Friends Online](Friends-Online)
 * [Guild Friends Online](Guild-Friends-Online)
 * [Inventory Space](Inventory-Space)
