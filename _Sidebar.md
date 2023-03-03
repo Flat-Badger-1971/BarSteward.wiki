@@ -37,6 +37,7 @@
   * [Event Tickets](Event-Tickets)
   * [Fence Reset Timer](Fence-Reset-Timer)
   * [Fence Transactions](Fence-Transactions)
+  * [Found Recipes](Found-Recipes)
   * [FPS](FPS)
   * [Friends Online](Friends-Online)
   * [Furnishings](Furnishings)
